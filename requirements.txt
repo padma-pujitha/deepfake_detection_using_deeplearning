@@ -1,0 +1,9 @@
+torch
+torchvision
+facenet-pytorch
+Pillow
+numpy
+scikit-learn
+matplotlib
+opencv-python-headless
+streamlit
